@@ -10,8 +10,10 @@
 - Computer Networks, Information Security & Cryptography
 - HTML, CSS, PHP, MySQL
 - C++, Java, Python basics
+- Arduino, Embedded Systems, AI/Computer Vision basics
 
 ## Projects
+- **AI Based Robotic Sorter** — BS Robotics Final Year Project: AI waste sorting with webcam, Arduino Nano & SG90 servo motor (Hardware Designer & System Integrator)
 - **GetRest** — Furniture website (ADP final year project)
 - **Blood-Donation** — My first website (HTML/CSS/PHP)
 
