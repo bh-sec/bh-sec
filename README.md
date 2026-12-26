@@ -5,6 +5,9 @@
 🔐 Interested in Ethical Hacking, Web Security & Networking
 📚 Currently doing an Ethical Hacking internship (TechBiz Academy)
 
+## Certifications
+- **NASA ARSET — Fundamentals of Remote Sensing** (Dec 2026) — [Verify certificate](https://arset.unhosting.site/admin/tool/certificate/view.php?code=4028787414BH)
+
 ## Skills
 - Ethical Hacking & Vulnerability Assessment
 - Computer Networks, Information Security & Cryptography
