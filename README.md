@@ -3,7 +3,8 @@
 🎓 BS Robotics (in progress, expected Jan 2027) — Superior University Lahore
 🛡️ ADP in Cyber Security — Superior University Lahore
 🔐 Interested in Ethical Hacking, Web Security & Networking
-📚 Currently doing an Ethical Hacking internship (TechBiz Academy)
+💼 Currently doing an Ethical Hacking internship (TechBiz Academy)
+💼 Fiverr: https://www.fiverr.com/bilal00971 — Website Security Check, WordPress Security Audit, Resume/CV Writing, Data Entry
 
 ## Certifications
 - **NASA ARSET — Fundamentals of Remote Sensing** (Dec 2026) — [Verify certificate](https://arset.unhosting.site/admin/tool/certificate/view.php?code=4028787414BH)
